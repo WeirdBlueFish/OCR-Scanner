@@ -28,3 +28,5 @@ This project is an **Optical Character Recognition (OCR)** tool designed to digi
 
 ```Bash
 python ocr_advanced.py```
+
+Developed by Farbod Mehrgan
