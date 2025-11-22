@@ -21,12 +21,11 @@ This project is an **Optical Character Recognition (OCR)** tool designed to digi
    - Windows: Download installer from UB-Mannheim.
 
 2. **Install Python Dependencies:**
-   ```bash
-   pip install -r requirements.txt```
+
+   pip install -r requirements.txt
 
 3. **Run the Scanner:**
 
-```Bash
-python ocr_advanced.py```
+python ocr_advanced.py
 
-Developed by Farbod Mehrgan
+Developed by **Farbod Mehrgan**
